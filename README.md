@@ -77,7 +77,7 @@ Never miss an opportunity, deadline, or follow-up again. CareerCompass provides 
 
 ## 🚀 Tech Stack
 
--   **Modern Framework**: Built on Laravel 12, the latest version of PHP's most elegant framework
+-   **Modern Framework**: Built on Laravel 12
 -   **Beautiful Admin Panel**: Powered by Filament 3 for a responsive, feature-rich interface
 -   **Robust Database**: Compatible with MySQL, PostgreSQL, and **SQLite** for reliable data storage
 -   **Reactive Frontend**: Leveraging Livewire and Tailwind CSS for a smooth, modern UI experience
